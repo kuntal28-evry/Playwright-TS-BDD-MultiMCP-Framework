@@ -1,0 +1,33 @@
+{
+  "servers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ],
+      "type": "stdio"
+    },
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "playwright",
+        "run-test-mcp-server"
+      ]
+    },
+    "qa-mcp-server": {
+      "command": "C:\\Users\\KuntalMandal\\.local\\bin\\uv.EXE",
+      "args": [
+        "run",
+        "--frozen",
+        "--with",
+        "mcp[cli]",
+        "mcp",
+        "run",
+        "C:\\Users\\KuntalMandal\\OneDrive - Tietoevry\\Desktop\\Custom_mcp_WITH_PYTHONSDK\\server.py"
+      ],
+      "type": "stdio"
+    }
+  },
+  "inputs": []
+}

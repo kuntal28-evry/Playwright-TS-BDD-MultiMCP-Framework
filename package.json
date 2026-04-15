@@ -1,0 +1,24 @@
+{
+  "name": "playwright-bdd-framework",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "npx bddgen && npx playwright test",
+    "test:ui": "npx bddgen && npx playwright test --ui",
+    "test:headed": "npx bddgen && npx playwright test --headed",
+    "report": "npx playwright show-report",
+    "clean": "rm -rf .features-gen test-results playwright-report",
+    "clean:win": "rd /s /q .features-gen test-results playwright-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/mssql": "^9.1.9",
+    "@types/node": "^25.0.9",
+    "playwright-bdd": "^8.4.2"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.3",
+    "mssql": "^12.2.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-latest/xlsx-latest.tgz"
+  }
+}
